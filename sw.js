@@ -1,5 +1,5 @@
 /* TaxBreak service worker — offline shell + fresh data */
-const CACHE = 'taxbreak-v2';
+const CACHE = 'taxbreak-v3';
 const CORE = [
   './',
   './index.html',
