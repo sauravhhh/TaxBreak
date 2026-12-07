@@ -4,6 +4,8 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#f1f0ee">
+<link rel="manifest" href="manifest.json">
+<link rel="apple-touch-icon" href="icon-192.png">
 <title>Every tax break in the Income Tax Act (FY 2025-26): all 64, with what each saves</title>
 <meta name="description" content="All 64 Indian income tax breaks for FY 2025-26, each with what it can save, its deadline and the section it comes from. Filter by who you are, old or new regime.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Crect x='2' y='2' width='20' height='20' rx='6' fill='%230a7d3e'/%3E%3Crect x='7' y='13' width='3' height='5' fill='%23fff'/%3E%3Crect x='11' y='10' width='3' height='8' fill='%23fff'/%3E%3Crect x='15' y='7' width='3' height='11' fill='%23fff'/%3E%3C/svg%3E">
@@ -409,6 +411,7 @@ $("navMar").addEventListener("click", e => {
 renderStrip();
 renderChips();
 renderList();
+if ('serviceWorker' in navigator) { navigator.serviceWorker.register('sw.js'); }
 </script>
 </body>
 </html>
