@@ -1,0 +1,79 @@
+# TaxBreak
+
+> Every Indian income tax break for FY 2025-26 (AY 2026-27): 64 breaks, each with what it can save, its deadline and the section it comes from.
+
+## Pages
+
+- [Every tax break in the Income Tax Act](https://sauravhhh.github.io/TaxBreak/) — the list, with search and filters.
+- [For your agent](https://sauravhhh.github.io/TaxBreak/agent/) — a prompt to hand to an AI assistant with last year's ITR.
+- [Every break in one file](https://sauravhhh.github.io/TaxBreak/breaks.md) — all 64 breaks: saving, deadline, who it is for, section.
+- [The data](https://sauravhhh.github.io/TaxBreak/breaks.json) — every break's figure, deadline, section and who it is for.
+
+## Breaks
+
+- [Leave encashment (§ 10(10AA))](https://sauravhhh.github.io/TaxBreak/breaks/10-10aa.md): up to ₹7,80,000 a year; Both regimes; deadline Anytime.
+- [Invest gains in 54EC bonds (§ 54EC)](https://sauravhhh.github.io/TaxBreak/breaks/54ec.md): up to ₹6,25,000 a year; Both regimes; deadline 31 Jul.
+- [Gratuity (§ 10(10))](https://sauravhhh.github.io/TaxBreak/breaks/10-10.md): up to ₹6,24,000 a year; Both regimes; deadline Anytime.
+- [Presumptive tax for small business (§ 44AD)](https://sauravhhh.github.io/TaxBreak/breaks/44ad.md): up to ₹4,36,800 a year; Both regimes; deadline 31 Jul.
+- [Startup profits (§ 80IAC)](https://sauravhhh.github.io/TaxBreak/breaks/80iac.md): up to ₹3,12,000 a year; Old regime; deadline 31 Jul.
+- [Affordable housing projects (§ 80IBA)](https://sauravhhh.github.io/TaxBreak/breaks/80iba.md): up to ₹3,12,000 a year; Old regime; deadline 31 Jul.
+- [Producer companies (§ 80PA)](https://sauravhhh.github.io/TaxBreak/breaks/80pa.md): up to ₹3,12,000 a year; Old regime; deadline 31 Jul.
+- [Infrastructure (§ 80IA)](https://sauravhhh.github.io/TaxBreak/breaks/80ia.md): up to ₹3,12,000 a year; Old regime; deadline 31 Jul.
+- [Units in special-category states (§ 80IC)](https://sauravhhh.github.io/TaxBreak/breaks/80ic.md): up to ₹3,12,000 a year; Old regime; deadline 31 Jul.
+- [Units in the North East (§ 80IE)](https://sauravhhh.github.io/TaxBreak/breaks/80ie.md): up to ₹3,12,000 a year; Old regime; deadline 31 Jul.
+- [Commuted pension (§ 10(10A))](https://sauravhhh.github.io/TaxBreak/breaks/10-10a.md): up to ₹3,12,000 a year; Both regimes; deadline Anytime.
+- [Income in the North East (tribal areas) (§ 10(26))](https://sauravhhh.github.io/TaxBreak/breaks/10-26.md): up to ₹3,12,000 a year; Both regimes; deadline Anytime.
+- [Sikkimese income (§ 10(26AAA))](https://sauravhhh.github.io/TaxBreak/breaks/10-26aaa.md): up to ₹3,12,000 a year; Both regimes; deadline Anytime.
+- [Compulsory acquisition of farm land (§ 10(37))](https://sauravhhh.github.io/TaxBreak/breaks/10-37.md): up to ₹3,12,000 a year; Both regimes; deadline Anytime.
+- [Specified business — 100% of capital spend (§ 35AD)](https://sauravhhh.github.io/TaxBreak/breaks/35ad.md): up to ₹3,12,000 a year; Old regime; deadline 31 Jul.
+- [Contributions to scientific research (§ 35(1)(ii))](https://sauravhhh.github.io/TaxBreak/breaks/35-1-ii.md): up to ₹3,12,000 a year; Old regime; deadline 31 Jul.
+- [Depreciation on business assets (§ 32)](https://sauravhhh.github.io/TaxBreak/breaks/32.md): up to ₹3,12,000 a year; Both regimes; deadline 31 Jul.
+- [Voluntary retirement (VRS) (§ 10(10C))](https://sauravhhh.github.io/TaxBreak/breaks/10-10c.md): up to ₹1,56,000 a year; Both regimes; deadline Anytime.
+- [Presumptive tax for professionals (§ 44ADA)](https://sauravhhh.github.io/TaxBreak/breaks/44ada.md): up to ₹1,56,000 a year; Both regimes; deadline 31 Jul.
+- [House Rent Allowance (HRA) (§ 10(13A))](https://sauravhhh.github.io/TaxBreak/breaks/10-13a.md): up to ₹1,31,040 a year; Old regime; deadline 31 Mar.
+- [Reinvest house gains in a house (§ 54)](https://sauravhhh.github.io/TaxBreak/breaks/54.md): up to ₹1,25,000 a year; Both regimes; deadline 31 Jul.
+- [Reinvest any sale proceeds in a house (§ 54F)](https://sauravhhh.github.io/TaxBreak/breaks/54f.md): up to ₹1,25,000 a year; Both regimes; deadline 31 Jul.
+- [Reinvest farm land gains in farm land (§ 54B)](https://sauravhhh.github.io/TaxBreak/breaks/54b.md): up to ₹1,25,000 a year; Both regimes; deadline 31 Jul.
+- [Royalty on patents (§ 80RRB)](https://sauravhhh.github.io/TaxBreak/breaks/80rrb.md): up to ₹93,600 a year; Old regime; deadline 31 Jul.
+- [Royalty on books (§ 80QQB)](https://sauravhhh.github.io/TaxBreak/breaks/80qqb.md): up to ₹93,600 a year; Old regime; deadline 31 Jul.
+- [Home loan interest (§ 24(b))](https://sauravhhh.github.io/TaxBreak/breaks/24-b.md): up to ₹62,400 a year; Old regime; deadline 31 Mar.
+- [Rebate — no tax up to ₹12L (§ 87A)](https://sauravhhh.github.io/TaxBreak/breaks/87a.md): up to ₹60,000 a year; New regime; deadline 31 Jul.
+- [Invest under 80C (§ 80C)](https://sauravhhh.github.io/TaxBreak/breaks/80c.md): up to ₹46,800 a year; Old regime; deadline 31 Mar.
+- [Pension plans under 80CCC (§ 80CCC)](https://sauravhhh.github.io/TaxBreak/breaks/80ccc.md): up to ₹46,800 a year; Old regime; deadline 31 Mar.
+- [Your own NPS contribution (§ 80CCD(1))](https://sauravhhh.github.io/TaxBreak/breaks/80ccd-1.md): up to ₹46,800 a year; Old regime; deadline 31 Mar.
+- [Affordable home loan interest (§ 80EEA)](https://sauravhhh.github.io/TaxBreak/breaks/80eea.md): up to ₹46,800 a year; Old regime; deadline 31 Mar.
+- [Employer NPS contribution (§ 80CCD(2))](https://sauravhhh.github.io/TaxBreak/breaks/80ccd-2.md): up to ₹43,680 a year; Both regimes; deadline 31 Mar.
+- [Disabled dependant (§ 80DD)](https://sauravhhh.github.io/TaxBreak/breaks/80dd.md): up to ₹39,000 a year; Old regime; deadline 31 Mar.
+- [Your own disability (§ 80U)](https://sauravhhh.github.io/TaxBreak/breaks/80u.md): up to ₹39,000 a year; Old regime; deadline 31 Mar.
+- [Agniveer contribution (§ 80CCH)](https://sauravhhh.github.io/TaxBreak/breaks/80cch.md): up to ₹31,200 a year; Both regimes; deadline 31 Mar.
+- [Treatment of specified diseases (§ 80DDB)](https://sauravhhh.github.io/TaxBreak/breaks/80ddb.md): up to ₹31,200 a year; Old regime; deadline 31 Mar.
+- [Education loan interest (§ 80E)](https://sauravhhh.github.io/TaxBreak/breaks/80e.md): up to ₹31,200 a year; Old regime; deadline 31 Mar.
+- [Donations (§ 80G)](https://sauravhhh.github.io/TaxBreak/breaks/80g.md): up to ₹31,200 a year; Old regime; deadline 31 Mar.
+- [Donations for research (§ 80GGA)](https://sauravhhh.github.io/TaxBreak/breaks/80gga.md): up to ₹31,200 a year; Old regime; deadline 31 Mar.
+- [Donations to political parties (§ 80GGC)](https://sauravhhh.github.io/TaxBreak/breaks/80ggc.md): up to ₹31,200 a year; Old regime; deadline 31 Mar.
+- [Co-operative societies (§ 80P)](https://sauravhhh.github.io/TaxBreak/breaks/80p.md): up to ₹31,200 a year; Old regime; deadline 31 Jul.
+- [Inter-corporate dividend (§ 80M)](https://sauravhhh.github.io/TaxBreak/breaks/80m.md): up to ₹31,200 a year; Old regime; deadline 31 Jul.
+- [Leave Travel Allowance (LTA) (§ 10(5))](https://sauravhhh.github.io/TaxBreak/breaks/10-5.md): up to ₹31,200 a year; Old regime; deadline 31 Mar.
+- [EPF & PPF are tax-free (§ 10(11) · 10(12))](https://sauravhhh.github.io/TaxBreak/breaks/10-11-10-12.md): up to ₹31,200 a year; Both regimes; deadline Anytime.
+- [Life insurance maturity (§ 10(10D))](https://sauravhhh.github.io/TaxBreak/breaks/10-10d.md): up to ₹31,200 a year; Both regimes; deadline Anytime.
+- [Tax-free bond interest (§ 10(15))](https://sauravhhh.github.io/TaxBreak/breaks/10-15.md): up to ₹31,200 a year; Both regimes; deadline Anytime.
+- [Scholarships (§ 10(16))](https://sauravhhh.github.io/TaxBreak/breaks/10-16.md): up to ₹31,200 a year; Both regimes; deadline Anytime.
+- [Armed forces family pension (§ 10(19))](https://sauravhhh.github.io/TaxBreak/breaks/10-19.md): up to ₹31,200 a year; Both regimes; deadline Anytime.
+- [NRI account interest (§ 10(4))](https://sauravhhh.github.io/TaxBreak/breaks/10-4.md): up to ₹31,200 a year; Both regimes; deadline Anytime.
+- [Presumptive tax for truck owners (§ 44AE)](https://sauravhhh.github.io/TaxBreak/breaks/44ae.md): up to ₹31,200 a year; Both regimes; deadline 31 Jul.
+- [Hire new employees (§ 80JJAA)](https://sauravhhh.github.io/TaxBreak/breaks/80jjaa.md): up to ₹28,080 a year; Both regimes; deadline 31 Jul.
+- [Standard deduction (new regime) (§ 16(ia))](https://sauravhhh.github.io/TaxBreak/breaks/16-ia.md): up to ₹23,400 a year; New regime; deadline Anytime.
+- [Rent when you get no HRA (§ 80GG)](https://sauravhhh.github.io/TaxBreak/breaks/80gg.md): up to ₹18,720 a year; Old regime; deadline 31 Mar.
+- [Equity LTCG up to ₹1.25L tax-free (§ 112A)](https://sauravhhh.github.io/TaxBreak/breaks/112a.md): up to ₹15,625 a year; Both regimes; deadline 31 Mar.
+- [Extra NPS ₹50,000 (§ 80CCD(1B))](https://sauravhhh.github.io/TaxBreak/breaks/80ccd-1b.md): up to ₹15,600 a year; Old regime; deadline 31 Mar.
+- [Health insurance — self & family (§ 80D)](https://sauravhhh.github.io/TaxBreak/breaks/80d.md): up to ₹15,600 a year; Old regime; deadline 31 Mar.
+- [Health insurance — parents (§ 80D)](https://sauravhhh.github.io/TaxBreak/breaks/80d-2.md): up to ₹15,600 a year; Old regime; deadline 31 Mar.
+- [First home loan interest (§ 80EE)](https://sauravhhh.github.io/TaxBreak/breaks/80ee.md): up to ₹15,600 a year; Old regime; deadline 31 Mar.
+- [Senior citizen deposit interest (§ 80TTB)](https://sauravhhh.github.io/TaxBreak/breaks/80ttb.md): up to ₹15,600 a year; Old regime; deadline 31 Jul.
+- [Standard deduction (old regime) (§ 16(ia))](https://sauravhhh.github.io/TaxBreak/breaks/16-ia-2.md): up to ₹15,600 a year; Old regime; deadline Anytime.
+- [Rebate — no tax up to ₹5L (§ 87A)](https://sauravhhh.github.io/TaxBreak/breaks/87a-2.md): up to ₹12,500 a year; Old regime; deadline 31 Jul.
+- [Equity STCG at 20%, not your slab (§ 111A)](https://sauravhhh.github.io/TaxBreak/breaks/111a.md): up to ₹10,000 a year; Both regimes; deadline 31 Mar.
+- [Family pension deduction (§ 57(iia))](https://sauravhhh.github.io/TaxBreak/breaks/57-iia.md): up to ₹7,800 a year; New regime; deadline 31 Jul.
+- [Savings account interest (§ 80TTA)](https://sauravhhh.github.io/TaxBreak/breaks/80tta.md): up to ₹3,120 a year; Old regime; deadline 31 Jul.
+
+Figures are FY 2025-26's, under the Income-tax Act, 1961. Information, not tax advice.
