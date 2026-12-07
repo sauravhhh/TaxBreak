@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#f1f0ee">
+<title>Every tax break for your AI agent (FY 2025-26): a prompt, Markdown and JSON</title>
+<meta name="description" content="Hand the whole list of 64 Indian income tax breaks to Claude, ChatGPT or Muse with last year's ITR — it checks every break against your numbers.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Crect x='2' y='2' width='20' height='20' rx='6' fill='%230a7d3e'/%3E%3Crect x='7' y='13' width='3' height='5' fill='%23fff'/%3E%3Crect x='11' y='10' width='3' height='8' fill='%23fff'/%3E%3Crect x='15' y='7' width='3' height='11' fill='%23fff'/%3E%3C/svg%3E">
+<style>
+  :root{--bg:#f1f0ee;--ink:#141414;--muted:#6e6e6e;--card:#fff;--line:#e3e1de;--accent:#0a7d3e;--accent-soft:#e7f2ec;--margin:clamp(16px,4vw,48px)}
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{font-family:system-ui,-apple-system,"Segoe UI",sans-serif;color:var(--ink);background:var(--bg);font-size:16px;line-height:1.5;-webkit-font-smoothing:antialiased}
+  a{color:inherit;text-decoration:none}
+  button{font:inherit;cursor:pointer}
+  .wrap{max-width:1180px;margin:0 auto;padding:0 var(--margin)}
+  header.top{position:sticky;top:0;z-index:10;background:var(--bg);border-bottom:1px solid var(--line)}
+  header.top .wrap{display:flex;align-items:center;justify-content:space-between;height:64px;gap:16px}
+  .brand{display:flex;align-items:center;gap:10px;font-weight:700;font-size:18px;letter-spacing:-.02em}
+  .brand svg{width:26px;height:26px}
+  nav{display:flex;gap:26px;font-size:15px}
+  nav a{color:var(--muted)} nav a:hover{color:var(--ink)} nav a.active{color:var(--ink);font-weight:600}
+  @media (max-width:720px){nav{gap:14px;font-size:14px} .brand span{display:none}}
+  .crumb{margin-top:26px;font-size:15px;color:var(--muted)} .crumb b{color:var(--ink)}
+  h1{font-size:clamp(44px,7vw,88px);line-height:1;letter-spacing:-.045em;font-weight:800;margin:14px 0 20px;max-width:14ch}
+  .lede{font-size:19px;color:#3d3d3d;max-width:62ch} .lede b{color:var(--ink)}
+  .promptbox{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:22px;margin-top:28px}
+  .promptbox p{font-size:17px;line-height:1.65}
+  .promptbox p code{background:var(--bg);border-radius:4px;padding:0 4px;font-size:15px}
+  .btns{display:flex;gap:10px;margin-top:18px;flex-wrap:wrap}
+  .btn-primary{background:var(--ink);color:#fff;border:0;border-radius:999px;height:48px;padding:0 22px;font-weight:600;font-size:16px}
+  .btn-ghost{background:#fff;border:1px solid var(--line);border-radius:999px;height:48px;padding:0 20px;font-weight:600;font-size:15px}
+  .copied{font-size:14px;color:var(--accent);font-weight:600;align-self:center;display:none}
+  .copied.on{display:inline}
+  h2{font-size:26px;letter-spacing:-.03em;margin-top:44px}
+  .sub{color:var(--muted);margin-top:6px;max-width:62ch}
+  .files{margin-top:18px}
+  .file{display:block;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px 20px;margin-bottom:10px}
+  .file:hover{border-color:#c9c6c1}
+  .file .u{font-weight:700;font-size:17px;letter-spacing:-.01em}
+  .file .d{color:var(--muted);font-size:15px;margin-top:2px}
+  .note{margin-top:28px;font-size:14px;color:var(--muted);max-width:70ch}
+  footer{margin-top:40px;padding:28px 0 40px;border-top:1px solid var(--line);color:var(--muted);font-size:14px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+  footer a{color:var(--ink);text-decoration:underline;text-underline-offset:3px}
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="../">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="6" fill="#0a7d3e"/><rect x="7" y="13" width="3" height="5" fill="#fff"/><rect x="11" y="10" width="3" height="8" fill="#fff"/><rect x="15" y="7" width="3" height="11" fill="#fff"/></svg>
+      <span>TaxBreak</span>
+    </a>
+    <nav>
+      <a href="../">All breaks</a>
+      <a href="../#list">A to Z</a>
+      <a href="../#list">31 March</a>
+      <a href="#" class="active">For your agent</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+  <div class="crumb"><a href="../">Every tax break</a> / <b>For your agent</b></div>
+  <h1>Hand it to your agent.</h1>
+  <p class="lede">The whole list is open to Claude, ChatGPT, Muse or whatever assistant you use. Give it last year&rsquo;s ITR and it checks all <b>64 breaks</b> against your numbers.</p>
+
+  <section class="promptbox">
+    <p id="promptText">Read https://sauravhhh.github.io/TaxBreak/breaks.md, the list of every Indian income tax break for FY 2025-26. I'll attach last year's ITR; if it isn't attached, ask me for it, or for the figures you need, before you start. Tell me which breaks apply to me, what each is worth on my numbers and which close on 31 March. For each one that fits, open its page (the .md link on its line) and use its steps, what you need and what to watch out for to tell me exactly what to do and by when. Never count two that share a limit twice, and say what you would need to know to be sure.</p>
+    <div class="btns">
+      <button class="btn-primary" id="copyBtn" type="button">Copy the prompt</button>
+      <a class="btn-ghost" style="display:inline-flex;align-items:center" href="https://claude.ai/new?q=Read%20https%3A//sauravhhh.github.io/TaxBreak/breaks.md%2C%20the%20list%20of%20every%20Indian%20income%20tax%20break%20for%20FY%202025-26.%20I%27ll%20attach%20last%20year%27s%20ITR%3B%20if%20it%20isn%27t%20attached%2C%20ask%20me%20for%20it%2C%20or%20for%20the%20figures%20you%20need%2C%20before%20you%20start.%20Tell%20me%20which%20breaks%20apply%20to%20me%2C%20what%20each%20is%20worth%20on%20my%20numbers%20and%20which%20close%20on%2031%20March.%20For%20each%20one%20that%20fits%2C%20open%20its%20page%20%28the%20.md%20link%20on%20its%20line%29%20and%20use%20its%20steps%2C%20what%20you%20need%20and%20what%20to%20watch%20out%20for%20to%20tell%20me%20exactly%20what%20to%20do%20and%20by%20when.%20Never%20count%20two%20that%20share%20a%20limit%20twice%2C%20and%20say%20what%20you%20would%20need%20to%20know%20to%20be%20sure." target="_blank" rel="noopener">Open in Claude</a>
+      <a class="btn-ghost" style="display:inline-flex;align-items:center" href="https://chatgpt.com/?q=Read%20https%3A//sauravhhh.github.io/TaxBreak/breaks.md%2C%20the%20list%20of%20every%20Indian%20income%20tax%20break%20for%20FY%202025-26.%20I%27ll%20attach%20last%20year%27s%20ITR%3B%20if%20it%20isn%27t%20attached%2C%20ask%20me%20for%20it%2C%20or%20for%20the%20figures%20you%20need%2C%20before%20you%20start.%20Tell%20me%20which%20breaks%20apply%20to%20me%2C%20what%20each%20is%20worth%20on%20my%20numbers%20and%20which%20close%20on%2031%20March.%20For%20each%20one%20that%20fits%2C%20open%20its%20page%20%28the%20.md%20link%20on%20its%20line%29%20and%20use%20its%20steps%2C%20what%20you%20need%20and%20what%20to%20watch%20out%20for%20to%20tell%20me%20exactly%20what%20to%20do%20and%20by%20when.%20Never%20count%20two%20that%20share%20a%20limit%20twice%2C%20and%20say%20what%20you%20would%20need%20to%20know%20to%20be%20sure." target="_blank" rel="noopener">Open in ChatGPT</a>
+      <span class="copied" id="copied">Copied</span>
+    </div>
+  </section>
+  <p class="sub" style="margin-top:14px">Paste it into a chat with last year&rsquo;s ITR attached. To narrow it to your situation first, <a href="../" style="text-decoration:underline">filter the list</a> and copy the prompt under it: your filters come with it.</p>
+  <p class="sub">Each break page has its own prompt too, under <b>Have your agent do it</b>: it checks that one break against your ITR and walks you through doing it.</p>
+
+  <h2>Or point it at the files</h2>
+  <p class="sub">For an assistant that reads links, or your own code. Every file is free to use with a link back (CC BY 4.0).</p>
+  <div class="files">
+    <a class="file" href="../breaks.md"><div class="u">sauravhhh.github.io/TaxBreak/breaks.md</div><div class="d">Every break in one file: what each saves, its deadline, who it&rsquo;s for and the section.</div></a>
+    <a class="file" href="../breaks.json"><div class="u">sauravhhh.github.io/TaxBreak/breaks.json</div><div class="d">The data: every break&rsquo;s figure, deadline, section, source and who it&rsquo;s for.</div></a>
+    <a class="file" href="../llms.txt"><div class="u">sauravhhh.github.io/TaxBreak/llms.txt</div><div class="d">The map of the site for assistants, every break with its one line.</div></a>
+  </div>
+
+  <p class="note">Figures are FY 2025-26&rsquo;s, under the Income-tax Act, 1961. Updated December 7, 2026. Information, not advice.</p>
+</main>
+
+<footer class="wrap">
+  <span>&copy; 2026 TaxBreak &middot; FY 2025-26 (AY 2026-27) &middot; Figures checked against the Income-tax Act</span>
+  <span>Made by <a href="https://github.com/sauravhhh" target="_blank" rel="noopener">sauravhhh</a> &middot; Inspired by <a href="https://everytaxbreak.com/agent" target="_blank" rel="noopener">everytaxbreak.com/agent</a></span>
+</footer>
+
+<script>
+document.getElementById("copyBtn").addEventListener("click", async () => {
+  const text = document.getElementById("promptText").innerText;
+  try {
+    await navigator.clipboard.writeText(text);
+  } catch (e) {
+    const ta = document.createElement("textarea");
+    ta.value = text; document.body.appendChild(ta); ta.select();
+    document.execCommand("copy"); ta.remove();
+  }
+  const c = document.getElementById("copied");
+  c.classList.add("on");
+  setTimeout(() => c.classList.remove("on"), 2000);
+});
+</script>
+</body>
+</html>
