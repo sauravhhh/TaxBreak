@@ -71,4 +71,4 @@ Figures are FY 2025-26's, under the Income-tax Act, 1961. Information, not tax a
 - [Family pension deduction (§ 57(iia))](breaks/57-iia.md) — up to ₹7,800 a year; up to ₹25,000; New regime; deadline 31 Jul; for Senior citizen (60+). Family pension — 1/3 or ₹25,000 (new regime) / ₹15,000 (old), whichever is lower.
 - [Savings account interest (§ 80TTA)](breaks/80tta.md) — up to ₹3,120 a year; up to ₹10,000; Old regime; deadline 31 Jul; for Salaried, Self-employed, Investor. Interest on savings accounts — ₹10,000. (Senior citizens use 80TTB instead.)
 
-Source: https://sauravhhh.github.io/TaxBreak/ — free to use with a link back (CC BY 4.0).
+Source: https://taxbreak.vercel.app/ — free to use with a link back (CC BY 4.0).
