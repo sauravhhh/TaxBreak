@@ -5,7 +5,6 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#f1f0ee">
 <link rel="manifest" href="manifest.json">
-<link rel="icon" href="icon-192.png">
 <link rel="apple-touch-icon" href="icon-192.png">
 <title>Every tax break in the Income Tax Act (FY 2025-26): all 64, with what each saves</title>
 <meta name="description" content="All 64 Indian income tax breaks for FY 2025-26, each with what it can save, its deadline and the section it comes from. Filter by who you are, old or new regime.">
@@ -108,13 +107,11 @@
 <header class="top">
   <div class="wrap">
     <a class="brand" href="#">
-      <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="6" fill="#0a7d3e"/><text x="12" y="17.2" text-anchor="middle" font-family="system-ui, sans-serif" font-size="13" font-weight="700" fill="#fff">&#8377;</text></svg>
+      <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="6" fill="#0a7d3e"/><rect x="7" y="13" width="3" height="5" fill="#fff"/><rect x="11" y="10" width="3" height="8" fill="#fff"/><rect x="15" y="7" width="3" height="11" fill="#fff"/></svg>
       <span>TaxBreak</span>
     </a>
     <nav>
-      <a href="#list" class="active">All breaks</a>
       <a href="#" id="navAz">A to Z</a>
-      <a href="#" id="navMar">31 March</a>
       <a href="agent/">For your agent</a>
     </nav>
   </div>
@@ -398,13 +395,6 @@ $("moreBtn").addEventListener("click", () => $("moreFilters").classList.toggle("
 $("navAz").addEventListener("click", e => {
   e.preventDefault();
   state.sort = "az"; $("sort").value = "az"; renderList();
-  $("list").scrollIntoView({behavior:"smooth"});
-});
-$("navMar").addEventListener("click", e => {
-  e.preventDefault();
-  state.deadline = "31 Mar"; $("deadline").value = "31 Mar";
-  $("moreFilters").classList.add("on");
-  renderList();
   $("list").scrollIntoView({behavior:"smooth"});
 });
 
