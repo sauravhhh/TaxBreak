@@ -1,5 +1,5 @@
 {
-  "site": "https://sauravhhh.github.io/TaxBreak",
+  "site": "https://taxbreak.vercel.app",
   "year": "FY 2025-26 (AY 2026-27)",
   "count": 64,
   "rate_note": "Savings are the most a break can save in a year at the top slab, 30% plus 4% health & education cess (31.2%), unless the break is a rebate (face value) or the equity LTCG exemption (12.5% of Rs 1,25,000). Where a break has no fixed cap, the figure is for the example amount in the description.",
@@ -21,7 +21,7 @@
       "regime": "Old regime",
       "deadline": "31 Mar",
       "description": "PPF, ELSS, LIC premium, EPF, NSC, 5-year tax-saver FD, Sukanya Samriddhi, tuition fees for two children, home-loan principal. The ₹1.5L basket is shared with 80CCC and 80CCD(1).",
-      "page": "https://sauravhhh.github.io/TaxBreak/breaks/80c.md"
+      "page": "https://taxbreak.vercel.app/breaks/80c.md"
     },
     {
       "name": "Pension plans under 80CCC",
@@ -36,7 +36,7 @@
       "regime": "Old regime",
       "deadline": "31 Mar",
       "description": "Annuity or pension plans of a life insurer. Shares the same ₹1.5L basket as 80C — no extra room once 80C is full.",
-      "page": "https://sauravhhh.github.io/TaxBreak/breaks/80ccc.md"
+      "page": "https://taxbreak.vercel.app/breaks/80ccc.md"
     },
     {
       "name": "Your own NPS contribution",
@@ -51,7 +51,7 @@
       "regime": "Old regime",
       "deadline": "31 Mar",
       "description": "Own NPS Tier-1 contribution — 10% of salary (20% of income for others). Within the ₹1.5L basket with 80C.",
-      "page": "https://sauravhhh.github.io/TaxBreak/breaks/80ccd-1.md"
+      "page": "https://taxbreak.vercel.app/breaks/80ccd-1.md"
     },
     {
       "name": "Extra NPS ₹50,000",
@@ -66,7 +66,7 @@
       "regime": "Old regime",
       "deadline": "31 Mar",
       "description": "Additional NPS contribution, over and above the ₹1.5L 80C limit. The most under-used deduction.",
-      "page": "https://sauravhhh.github.io/TaxBreak/breaks/80ccd-1b.md"
+      "page": "https://taxbreak.vercel.app/breaks/80ccd-1b.md"
     },
     {
       "name": "Employer NPS contribution",
@@ -80,7 +80,7 @@
       "regime": "Both regimes",
       "deadline": "31 Mar",
       "description": "Employer's NPS contribution — 14% of basic under the new regime (10% private / 14% govt under old). Available in both regimes. Example: basic ₹10L.",
-      "page": "https://sauravhhh.github.io/TaxBreak/breaks/80ccd-2.md"
+      "page": "https://taxbreak.vercel.app/breaks/80ccd-2.md"
     },
     {
       "name": "Agniveer contribution",
@@ -94,7 +94,7 @@
       "regime": "Both regimes",
       "deadline": "31 Mar",
       "description": "An Agniveer's own contribution to the Agnipath corpus, and the government's matching share. Available in both regimes. Example: ₹1L contribution.",
-      "page": "https://sauravhhh.github.io/TaxBreak/breaks/80cch.md"
+      "page": "https://taxbreak.vercel.app/breaks/80cch.md"
     },
     {
       "name": "Health insurance — self & family",
@@ -110,7 +110,7 @@
       "regime": "Old regime",
       "deadline": "31 Mar",
       "description": "Health premium for self, spouse, children — ₹25,000 (₹50,000 if you or your spouse is a senior citizen). Preventive check-up ₹5,000 sits inside the limit.",
-      "page": "https://sauravhhh.github.io/TaxBreak/breaks/80d.md"
+      "page": "https://taxbreak.vercel.app/breaks/80d.md"
     },
     {
       "name": "Health insurance — parents",
@@ -126,7 +126,7 @@
       "regime": "Old regime",
       "deadline": "31 Mar",
       "description": "Health premium for parents — ₹25,000 (₹50,000 if a parent is a senior citizen). Claim it on top of your own 80D.",
-      "page": "https://sauravhhh.github.io/TaxBreak/breaks/80d-2.md"
+      "page": "https://taxbreak.vercel.app/breaks/80d-2.md"
     },
     {
       "name": "Disabled dependant",
@@ -143,7 +143,7 @@
       "regime": "Old regime",
       "deadline": "31 Mar",
       "description": "Maintenance and medical treatment of a dependant with disability — ₹75,000 (₹1,25,000 for severe disability, 80%+). Flat amount, no bills needed; a government-doctor certificate is.",
-      "page": "https://sauravhhh.github.io/TaxBreak/breaks/80dd.md"
+      "page": "https://taxbreak.vercel.app/breaks/80dd.md"
     },
     {
       "name": "Treatment of specified diseases",
@@ -159,7 +159,7 @@
       "regime": "Old regime",
       "deadline": "31 Mar",
       "description": "Medical treatment of specified diseases (cancer, kidney failure, Parkinson's and more) — ₹40,000 (₹1,00,000 for senior citizens).",
-      "page": "https://sauravhhh.github.io/TaxBreak/breaks/80ddb.md"
+      "page": "https://taxbreak.vercel.app/breaks/80ddb.md"
     },
     {
       "name": "Education loan interest",
@@ -176,7 +176,7 @@
       "regime": "Old regime",
       "deadline": "31 Mar",
       "description": "Interest on an education loan for self, spouse, children or a student you are guardian of. No cap, for 8 years. Example: ₹1L interest.",
-      "page": "https://sauravhhh.github.io/TaxBreak/breaks/80e.md"
+      "page": "https://taxbreak.vercel.app/breaks/80e.md"
     },
     {
       "name": "First home loan interest",
@@ -190,7 +190,7 @@
       "regime": "Old regime",
       "deadline": "31 Mar",
       "description": "Extra interest on a first home loan (sanctioned in 2016-17, house value ≤₹50L). For existing borrowers; on top of 24(b).",
-      "page": "https://sauravhhh.github.io/TaxBreak/breaks/80ee.md"
+      "page": "https://taxbreak.vercel.app/breaks/80ee.md"
     },
     {
       "name": "Affordable home loan interest",
@@ -204,7 +204,7 @@
       "regime": "Old regime",
       "deadline": "31 Mar",
       "description": "Extra interest on an affordable-housing loan (stamp duty ≤₹45L, sanctioned till 31 Mar 2022). For existing borrowers; on top of 24(b).",
-      "page": "https://sauravhhh.github.io/TaxBreak/breaks/80eea.md"
+      "page": "https://taxbreak.vercel.app/breaks/80eea.md"
     },
     {
       "name": "Home loan interest",
@@ -219,7 +219,7 @@
       "regime": "Old regime",
       "deadline": "31 Mar",
       "description": "Interest on a home loan for a self-occupied house — up to ₹2,00,000 a year. For a let-out house the full interest is deductible (loss set-off capped at ₹2L).",
-      "page": "https://sauravhhh.github.io/TaxBreak/breaks/24-b.md"
+      "page": "https://taxbreak.vercel.app/breaks/24-b.md"
     },
     {
       "name": "Donations",
@@ -236,7 +236,7 @@
       "regime": "Old regime",
       "deadline": "31 Mar",
       "description": "Donations to approved funds and charities — 50% or 100% deductible, some capped at 10% of income. Cash donations above ₹2,000 are not allowed. Example: ₹1L donated.",
-      "page": "https://sauravhhh.github.io/TaxBreak/breaks/80g.md"
+      "page": "https://taxbreak.vercel.app/breaks/80g.md"
     },
     {
       "name": "Rent when you get no HRA",
@@ -251,7 +251,7 @@
       "regime": "Old regime",
       "deadline": "31 Mar",
       "description": "Rent paid when you get no HRA — least of ₹5,000 a month, 25% of total income, and rent paid minus 10% of total income.",
-      "page": "https://sauravhhh.github.io/TaxBreak/breaks/80gg.md"
+      "page": "https://taxbreak.vercel.app/breaks/80gg.md"
     },
     {
       "name": "Donations for research",
@@ -267,7 +267,7 @@
       "regime": "Old regime",
       "deadline": "31 Mar",
       "description": "Donations for scientific research or rural development — 100% deductible. Not for those with business income. Example: ₹1L donated.",
-      "page": "https://sauravhhh.github.io/TaxBreak/breaks/80gga.md"
+      "page": "https://taxbreak.vercel.app/breaks/80gga.md"
     },
     {
       "name": "Donations to political parties",
@@ -281,7 +281,7 @@
       "regime": "Old regime",
       "deadline": "31 Mar",
       "description": "Donations to political parties — 100% of the donation. Example: ₹1L donated.",
-      "page": "https://sauravhhh.github.io/TaxBreak/breaks/80ggc.md"
+      "page": "https://taxbreak.vercel.app/breaks/80ggc.md"
     },
     {
       "name": "Savings account interest",
@@ -297,7 +297,7 @@
       "regime": "Old regime",
       "deadline": "31 Jul",
       "description": "Interest on savings accounts — ₹10,000. (Senior citizens use 80TTB instead.)",
-      "page": "https://sauravhhh.github.io/TaxBreak/breaks/80tta.md"
+      "page": "https://taxbreak.vercel.app/breaks/80tta.md"
     },
     {
       "name": "Senior citizen deposit interest",
@@ -312,7 +312,7 @@
       "regime": "Old regime",
       "deadline": "31 Jul",
       "description": "Interest on deposits for senior citizens — ₹50,000 (savings, FD and post-office interest together).",
-      "page": "https://sauravhhh.github.io/TaxBreak/breaks/80ttb.md"
+      "page": "https://taxbreak.vercel.app/breaks/80ttb.md"
     },
     {
       "name": "Your own disability",
@@ -326,7 +326,7 @@
       "regime": "Old regime",
       "deadline": "31 Mar",
       "description": "Taxpayer's own disability — ₹75,000 (₹1,25,000 for severe disability, 80%+). Flat amount; claim 80U for yourself and 80DD for a dependant, not both for the same person.",
-      "page": "https://sauravhhh.github.io/TaxBreak/breaks/80u.md"
+      "page": "https://taxbreak.vercel.app/breaks/80u.md"
     },
     {
       "name": "Royalty on patents",
@@ -341,7 +341,7 @@
       "regime": "Old regime",
       "deadline": "31 Jul",
       "description": "Royalty on patents — up to ₹3,00,000.",
-      "page": "https://sauravhhh.github.io/TaxBreak/breaks/80rrb.md"
+      "page": "https://taxbreak.vercel.app/breaks/80rrb.md"
     },
     {
       "name": "Royalty on books",
@@ -355,7 +355,7 @@
       "regime": "Old regime",
       "deadline": "31 Jul",
       "description": "Royalty on books (literary, artistic or scientific) — up to ₹3,00,000.",
-      "page": "https://sauravhhh.github.io/TaxBreak/breaks/80qqb.md"
+      "page": "https://taxbreak.vercel.app/breaks/80qqb.md"
     },
     {
       "name": "Hire new employees",
@@ -369,7 +369,7 @@
       "regime": "Both regimes",
       "deadline": "31 Jul",
       "description": "30% of additional wages for new employees, for 3 years. Available in both regimes. Example: one employee at ₹25,000/month.",
-      "page": "https://sauravhhh.github.io/TaxBreak/breaks/80jjaa.md"
+      "page": "https://taxbreak.vercel.app/breaks/80jjaa.md"
     },
     {
       "name": "Startup profits",
@@ -384,7 +384,7 @@
       "regime": "Old regime",
       "deadline": "31 Jul",
       "description": "100% deduction on profits for 3 consecutive years (out of 10) for DPIIT-recognised startups. Example: ₹10L profit.",
-      "page": "https://sauravhhh.github.io/TaxBreak/breaks/80iac.md"
+      "page": "https://taxbreak.vercel.app/breaks/80iac.md"
     },
     {
       "name": "Affordable housing projects",
@@ -398,7 +398,7 @@
       "regime": "Old regime",
       "deadline": "31 Jul",
       "description": "100% deduction on profits from affordable housing projects (for existing approved projects). Example: ₹10L profit.",
-      "page": "https://sauravhhh.github.io/TaxBreak/breaks/80iba.md"
+      "page": "https://taxbreak.vercel.app/breaks/80iba.md"
     },
     {
       "name": "Co-operative societies",
@@ -413,7 +413,7 @@
       "regime": "Old regime",
       "deadline": "31 Jul",
       "description": "Co-operative societies — up to ₹1,00,000 for consumer co-ops (and more for others, e.g. cottage industries).",
-      "page": "https://sauravhhh.github.io/TaxBreak/breaks/80p.md"
+      "page": "https://taxbreak.vercel.app/breaks/80p.md"
     },
     {
       "name": "Producer companies",
@@ -428,7 +428,7 @@
       "regime": "Old regime",
       "deadline": "31 Jul",
       "description": "100% deduction for producer companies (turnover up to ₹100 crore) for 5 years. Example: ₹10L profit.",
-      "page": "https://sauravhhh.github.io/TaxBreak/breaks/80pa.md"
+      "page": "https://taxbreak.vercel.app/breaks/80pa.md"
     },
     {
       "name": "Inter-corporate dividend",
@@ -442,7 +442,7 @@
       "regime": "Old regime",
       "deadline": "31 Jul",
       "description": "Dividend received from a domestic company, deductible to the extent it is distributed onward to shareholders. Example: ₹1L dividend.",
-      "page": "https://sauravhhh.github.io/TaxBreak/breaks/80m.md"
+      "page": "https://taxbreak.vercel.app/breaks/80m.md"
     },
     {
       "name": "Infrastructure",
@@ -456,7 +456,7 @@
       "regime": "Old regime",
       "deadline": "31 Jul",
       "description": "100% deduction for 10 years for infrastructure (roads, ports, power, water). For existing undertakings. Example: ₹10L profit.",
-      "page": "https://sauravhhh.github.io/TaxBreak/breaks/80ia.md"
+      "page": "https://taxbreak.vercel.app/breaks/80ia.md"
     },
     {
       "name": "Units in special-category states",
@@ -470,7 +470,7 @@
       "regime": "Old regime",
       "deadline": "31 Jul",
       "description": "100% deduction for units in Himachal, Uttarakhand, the North East and J&K. For existing undertakings. Example: ₹10L profit.",
-      "page": "https://sauravhhh.github.io/TaxBreak/breaks/80ic.md"
+      "page": "https://taxbreak.vercel.app/breaks/80ic.md"
     },
     {
       "name": "Units in the North East",
@@ -484,7 +484,7 @@
       "regime": "Old regime",
       "deadline": "31 Jul",
       "description": "100% deduction for 10 years for units in the North Eastern states. For existing undertakings. Example: ₹10L profit.",
-      "page": "https://sauravhhh.github.io/TaxBreak/breaks/80ie.md"
+      "page": "https://taxbreak.vercel.app/breaks/80ie.md"
     },
     {
       "name": "House Rent Allowance (HRA)",
@@ -498,7 +498,7 @@
       "regime": "Old regime",
       "deadline": "31 Mar",
       "description": "HRA is exempt up to the lowest of: actual HRA, rent paid minus 10% of salary, and 50% of salary (metro) / 40% (non-metro). Example: basic ₹12L, rent ₹45,000/month.",
-      "page": "https://sauravhhh.github.io/TaxBreak/breaks/10-13a.md"
+      "page": "https://taxbreak.vercel.app/breaks/10-13a.md"
     },
     {
       "name": "Leave Travel Allowance (LTA)",
@@ -512,7 +512,7 @@
       "regime": "Old regime",
       "deadline": "31 Mar",
       "description": "Leave Travel Allowance for domestic travel for self and family — twice in a block of 4 years. Example: ₹1L of travel.",
-      "page": "https://sauravhhh.github.io/TaxBreak/breaks/10-5.md"
+      "page": "https://taxbreak.vercel.app/breaks/10-5.md"
     },
     {
       "name": "Standard deduction (new regime)",
@@ -526,7 +526,7 @@
       "regime": "New regime",
       "deadline": "Anytime",
       "description": "₹75,000 flat for salaried employees and pensioners under the new regime. Automatic — no action needed.",
-      "page": "https://sauravhhh.github.io/TaxBreak/breaks/16-ia.md"
+      "page": "https://taxbreak.vercel.app/breaks/16-ia.md"
     },
     {
       "name": "Standard deduction (old regime)",
@@ -540,7 +540,7 @@
       "regime": "Old regime",
       "deadline": "Anytime",
       "description": "₹50,000 flat for salaried employees and pensioners under the old regime. Automatic — no action needed.",
-      "page": "https://sauravhhh.github.io/TaxBreak/breaks/16-ia-2.md"
+      "page": "https://taxbreak.vercel.app/breaks/16-ia-2.md"
     },
     {
       "name": "Rebate — no tax up to ₹12L",
@@ -556,7 +556,7 @@
       "regime": "New regime",
       "deadline": "31 Jul",
       "description": "New regime: rebate up to ₹60,000 — no tax on taxable income up to ₹12L (₹12.75L for salaried, with the ₹75,000 standard deduction). Marginal relief applies just above ₹12L.",
-      "page": "https://sauravhhh.github.io/TaxBreak/breaks/87a.md"
+      "page": "https://taxbreak.vercel.app/breaks/87a.md"
     },
     {
       "name": "Rebate — no tax up to ₹5L",
@@ -572,7 +572,7 @@
       "regime": "Old regime",
       "deadline": "31 Jul",
       "description": "Old regime: rebate up to ₹12,500 — no tax on total income up to ₹5L.",
-      "page": "https://sauravhhh.github.io/TaxBreak/breaks/87a-2.md"
+      "page": "https://taxbreak.vercel.app/breaks/87a-2.md"
     },
     {
       "name": "Gratuity",
@@ -586,7 +586,7 @@
       "regime": "Both regimes",
       "deadline": "Anytime",
       "description": "Gratuity on retirement or resignation — up to ₹20,00,000 tax-free.",
-      "page": "https://sauravhhh.github.io/TaxBreak/breaks/10-10.md"
+      "page": "https://taxbreak.vercel.app/breaks/10-10.md"
     },
     {
       "name": "Leave encashment",
@@ -600,7 +600,7 @@
       "regime": "Both regimes",
       "deadline": "Anytime",
       "description": "Leave encashment on retirement — up to ₹25,00,000 tax-free (non-government employees).",
-      "page": "https://sauravhhh.github.io/TaxBreak/breaks/10-10aa.md"
+      "page": "https://taxbreak.vercel.app/breaks/10-10aa.md"
     },
     {
       "name": "Voluntary retirement (VRS)",
@@ -614,7 +614,7 @@
       "regime": "Both regimes",
       "deadline": "Anytime",
       "description": "Compensation on voluntary retirement — up to ₹5,00,000 tax-free.",
-      "page": "https://sauravhhh.github.io/TaxBreak/breaks/10-10c.md"
+      "page": "https://taxbreak.vercel.app/breaks/10-10c.md"
     },
     {
       "name": "Commuted pension",
@@ -629,7 +629,7 @@
       "regime": "Both regimes",
       "deadline": "Anytime",
       "description": "Commuted pension — 1/3 tax-free (1/2 if you get no gratuity). Example: ₹10L commuted value.",
-      "page": "https://sauravhhh.github.io/TaxBreak/breaks/10-10a.md"
+      "page": "https://taxbreak.vercel.app/breaks/10-10a.md"
     },
     {
       "name": "EPF & PPF are tax-free",
@@ -644,7 +644,7 @@
       "regime": "Both regimes",
       "deadline": "Anytime",
       "description": "EPF and PPF are EEE — contribution, interest and maturity all tax-free. PPF interest (~7.1%) is never taxed. Example: ₹1L of interest.",
-      "page": "https://sauravhhh.github.io/TaxBreak/breaks/10-11-10-12.md"
+      "page": "https://taxbreak.vercel.app/breaks/10-11-10-12.md"
     },
     {
       "name": "Life insurance maturity",
@@ -659,7 +659,7 @@
       "regime": "Both regimes",
       "deadline": "Anytime",
       "description": "Life insurance maturity and death benefit are fully tax-free (if the premium is ≤10% of the sum assured). Example: ₹1L received.",
-      "page": "https://sauravhhh.github.io/TaxBreak/breaks/10-10d.md"
+      "page": "https://taxbreak.vercel.app/breaks/10-10d.md"
     },
     {
       "name": "Tax-free bond interest",
@@ -673,7 +673,7 @@
       "regime": "Both regimes",
       "deadline": "Anytime",
       "description": "Interest on tax-free bonds (NHAI, REC, IRFC and others) is fully exempt. Example: ₹1L interest.",
-      "page": "https://sauravhhh.github.io/TaxBreak/breaks/10-15.md"
+      "page": "https://taxbreak.vercel.app/breaks/10-15.md"
     },
     {
       "name": "Scholarships",
@@ -687,7 +687,7 @@
       "regime": "Both regimes",
       "deadline": "Anytime",
       "description": "Scholarships for education are fully tax-free. Example: ₹1L scholarship.",
-      "page": "https://sauravhhh.github.io/TaxBreak/breaks/10-16.md"
+      "page": "https://taxbreak.vercel.app/breaks/10-16.md"
     },
     {
       "name": "Armed forces family pension",
@@ -701,7 +701,7 @@
       "regime": "Both regimes",
       "deadline": "Anytime",
       "description": "Family pension of armed forces personnel who died in service is tax-free. Example: ₹1L pension.",
-      "page": "https://sauravhhh.github.io/TaxBreak/breaks/10-19.md"
+      "page": "https://taxbreak.vercel.app/breaks/10-19.md"
     },
     {
       "name": "NRI account interest",
@@ -715,7 +715,7 @@
       "regime": "Both regimes",
       "deadline": "Anytime",
       "description": "Interest on NRE and FCNR accounts is tax-free for NRIs. Example: ₹1L interest.",
-      "page": "https://sauravhhh.github.io/TaxBreak/breaks/10-4.md"
+      "page": "https://taxbreak.vercel.app/breaks/10-4.md"
     },
     {
       "name": "Income in the North East (tribal areas)",
@@ -731,7 +731,7 @@
       "regime": "Both regimes",
       "deadline": "Anytime",
       "description": "Income of members of Scheduled Tribes in specified North Eastern areas is exempt from income tax. Example: ₹10L income.",
-      "page": "https://sauravhhh.github.io/TaxBreak/breaks/10-26.md"
+      "page": "https://taxbreak.vercel.app/breaks/10-26.md"
     },
     {
       "name": "Sikkimese income",
@@ -746,7 +746,7 @@
       "regime": "Both regimes",
       "deadline": "Anytime",
       "description": "Income of Sikkimese individuals is exempt from income tax. Example: ₹10L income.",
-      "page": "https://sauravhhh.github.io/TaxBreak/breaks/10-26aaa.md"
+      "page": "https://taxbreak.vercel.app/breaks/10-26aaa.md"
     },
     {
       "name": "Compulsory acquisition of farm land",
@@ -760,7 +760,7 @@
       "regime": "Both regimes",
       "deadline": "Anytime",
       "description": "Capital gains on compulsory acquisition of agricultural land are exempt. Example: ₹10L gain.",
-      "page": "https://sauravhhh.github.io/TaxBreak/breaks/10-37.md"
+      "page": "https://taxbreak.vercel.app/breaks/10-37.md"
     },
     {
       "name": "Family pension deduction",
@@ -774,7 +774,7 @@
       "regime": "New regime",
       "deadline": "31 Jul",
       "description": "Family pension — 1/3 or ₹25,000 (new regime) / ₹15,000 (old), whichever is lower.",
-      "page": "https://sauravhhh.github.io/TaxBreak/breaks/57-iia.md"
+      "page": "https://taxbreak.vercel.app/breaks/57-iia.md"
     },
     {
       "name": "Equity LTCG up to ₹1.25L tax-free",
@@ -788,7 +788,7 @@
       "regime": "Both regimes",
       "deadline": "31 Mar",
       "description": "Long-term gains on listed shares and equity funds up to ₹1,25,000 a year are tax-free; above that, 12.5%.",
-      "page": "https://sauravhhh.github.io/TaxBreak/breaks/112a.md"
+      "page": "https://taxbreak.vercel.app/breaks/112a.md"
     },
     {
       "name": "Equity STCG at 20%, not your slab",
@@ -802,7 +802,7 @@
       "regime": "Both regimes",
       "deadline": "31 Mar",
       "description": "Short-term gains on listed equity are taxed at 20%, not your slab rate (up to 30%). Example: ₹1L gain saves ₹10,000.",
-      "page": "https://sauravhhh.github.io/TaxBreak/breaks/111a.md"
+      "page": "https://taxbreak.vercel.app/breaks/111a.md"
     },
     {
       "name": "Reinvest house gains in a house",
@@ -818,7 +818,7 @@
       "regime": "Both regimes",
       "deadline": "31 Jul",
       "description": "Reinvest long-term gains from selling a house into another house and the gain is exempt. Example: ₹10L gain.",
-      "page": "https://sauravhhh.github.io/TaxBreak/breaks/54.md"
+      "page": "https://taxbreak.vercel.app/breaks/54.md"
     },
     {
       "name": "Reinvest any sale proceeds in a house",
@@ -833,7 +833,7 @@
       "regime": "Both regimes",
       "deadline": "31 Jul",
       "description": "Reinvest the entire sale proceeds of any long-term asset (not a house) into a house and the gain is exempt. Example: ₹10L gain.",
-      "page": "https://sauravhhh.github.io/TaxBreak/breaks/54f.md"
+      "page": "https://taxbreak.vercel.app/breaks/54f.md"
     },
     {
       "name": "Invest gains in 54EC bonds",
@@ -848,7 +848,7 @@
       "regime": "Both regimes",
       "deadline": "31 Jul",
       "description": "Invest long-term gains in NHAI or REC bonds (up to ₹50L, locked in 5 years) and the gain is exempt.",
-      "page": "https://sauravhhh.github.io/TaxBreak/breaks/54ec.md"
+      "page": "https://taxbreak.vercel.app/breaks/54ec.md"
     },
     {
       "name": "Reinvest farm land gains in farm land",
@@ -862,7 +862,7 @@
       "regime": "Both regimes",
       "deadline": "31 Jul",
       "description": "Reinvest gains from agricultural land into new agricultural land and the gain is exempt. Example: ₹10L gain.",
-      "page": "https://sauravhhh.github.io/TaxBreak/breaks/54b.md"
+      "page": "https://taxbreak.vercel.app/breaks/54b.md"
     },
     {
       "name": "Presumptive tax for small business",
@@ -876,7 +876,7 @@
       "regime": "Both regimes",
       "deadline": "31 Jul",
       "description": "Small business (turnover up to ₹3 crore if 95% digital, else ₹2 crore): only 6%/8% of turnover is treated as income. No books needed. Example: ₹1 crore turnover, 6% = ₹6L income vs ₹20L actual profit.",
-      "page": "https://sauravhhh.github.io/TaxBreak/breaks/44ad.md"
+      "page": "https://taxbreak.vercel.app/breaks/44ad.md"
     },
     {
       "name": "Presumptive tax for professionals",
@@ -890,7 +890,7 @@
       "regime": "Both regimes",
       "deadline": "31 Jul",
       "description": "Professionals (receipts up to ₹75L if 95% digital, else ₹50L): only 50% of receipts is treated as income. No books needed. Example: ₹20L receipts, 50% = ₹10L income.",
-      "page": "https://sauravhhh.github.io/TaxBreak/breaks/44ada.md"
+      "page": "https://taxbreak.vercel.app/breaks/44ada.md"
     },
     {
       "name": "Presumptive tax for truck owners",
@@ -904,7 +904,7 @@
       "regime": "Both regimes",
       "deadline": "31 Jul",
       "description": "Goods carriage owners: ₹7,500 a month per vehicle (or ₹1,000 per tonne) is treated as income. Example: ₹1L saved.",
-      "page": "https://sauravhhh.github.io/TaxBreak/breaks/44ae.md"
+      "page": "https://taxbreak.vercel.app/breaks/44ae.md"
     },
     {
       "name": "Specified business — 100% of capital spend",
@@ -918,7 +918,7 @@
       "regime": "Old regime",
       "deadline": "31 Jul",
       "description": "100% deduction on capital expenditure for specified businesses (cold chain, warehousing, affordable housing, hospitals and more). Example: ₹10L spend.",
-      "page": "https://sauravhhh.github.io/TaxBreak/breaks/35ad.md"
+      "page": "https://taxbreak.vercel.app/breaks/35ad.md"
     },
     {
       "name": "Contributions to scientific research",
@@ -932,7 +932,7 @@
       "regime": "Old regime",
       "deadline": "31 Jul",
       "description": "100% deduction for contributions to approved scientific research associations and institutions. Example: ₹10L contributed.",
-      "page": "https://sauravhhh.github.io/TaxBreak/breaks/35-1-ii.md"
+      "page": "https://taxbreak.vercel.app/breaks/35-1-ii.md"
     },
     {
       "name": "Depreciation on business assets",
@@ -946,7 +946,7 @@
       "regime": "Both regimes",
       "deadline": "31 Jul",
       "description": "Depreciation on plant, machinery, vehicles and computers (up to 40% on written-down value) lowers taxable profit every year. Example: ₹10L of depreciation.",
-      "page": "https://sauravhhh.github.io/TaxBreak/breaks/32.md"
+      "page": "https://taxbreak.vercel.app/breaks/32.md"
     }
   ]
 }
