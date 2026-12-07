@@ -1,0 +1,413 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#f1f0ee">
+<title>Every tax break in the Income Tax Act (FY 2025-26): all 64, with what each saves</title>
+<meta name="description" content="All 64 Indian income tax breaks for FY 2025-26, each with what it can save, its deadline and the section it comes from. Filter by who you are, old or new regime.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Crect x='2' y='2' width='20' height='20' rx='6' fill='%230a7d3e'/%3E%3Crect x='7' y='13' width='3' height='5' fill='%23fff'/%3E%3Crect x='11' y='10' width='3' height='8' fill='%23fff'/%3E%3Crect x='15' y='7' width='3' height='11' fill='%23fff'/%3E%3C/svg%3E">
+<style>
+  :root{
+    --bg:#f1f0ee; --ink:#141414; --muted:#6e6e6e; --card:#ffffff; --line:#e3e1de;
+    --accent:#0a7d3e; --accent-soft:#e7f2ec;
+    --margin:clamp(16px,4vw,48px);
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{font-family:system-ui,-apple-system,"Segoe UI",sans-serif;color:var(--ink);background:var(--bg);font-size:16px;line-height:1.5;-webkit-font-smoothing:antialiased}
+  a{color:inherit;text-decoration:none}
+  button{font:inherit;cursor:pointer}
+  .wrap{max-width:1180px;margin:0 auto;padding:0 var(--margin)}
+  header.top{position:sticky;top:0;z-index:10;background:var(--bg);border-bottom:1px solid var(--line)}
+  header.top .wrap{display:flex;align-items:center;justify-content:space-between;height:64px;gap:16px}
+  .brand{display:flex;align-items:center;gap:10px;font-weight:700;font-size:18px;letter-spacing:-.02em}
+  .brand svg{width:26px;height:26px}
+  nav{display:flex;gap:26px;font-size:15px}
+  nav a{color:var(--muted)}
+  nav a:hover{color:var(--ink)}
+  nav a.active{color:var(--ink);font-weight:600}
+  @media (max-width:720px){ nav{gap:14px;font-size:14px} .brand span{display:none} }
+
+  h1{font-size:clamp(44px,7vw,88px);line-height:1;letter-spacing:-.045em;font-weight:800;margin:44px 0 20px;max-width:14ch}
+  .lede{font-size:19px;color:#3d3d3d;max-width:62ch}
+  .lede b{color:var(--ink)}
+
+  /* chart card */
+  .chartcard{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px 22px 12px;margin-top:28px;position:relative}
+  .chartcard .cap{font-size:14px;font-weight:600}
+  .chartcard .capright{float:right;color:var(--muted);font-weight:400;font-size:13px}
+  .chart{position:relative;height:170px;margin-top:26px}
+  .chart .dot{position:absolute;width:7px;height:7px;background:var(--ink);border-radius:1.5px;cursor:pointer;transform:translate(-50%,0)}
+  .chart .dot.sel{background:var(--accent);width:9px;height:9px}
+  .chart .axis{position:absolute;left:0;right:0;bottom:26px;height:1px;background:#c9c6c1}
+  .chart .tick{position:absolute;bottom:0;font-size:12px;color:var(--muted);transform:translateX(-50%)}
+  .chart .tick i{display:block;width:1px;height:6px;background:#c9c6c1;margin:0 auto 3px}
+  .chartTip{position:absolute;transform:translate(-50%,-100%);background:var(--ink);color:#fff;font-size:13px;padding:6px 10px;border-radius:8px;white-space:nowrap;pointer-events:none;display:none}
+  .chartTip b{color:#9be3b8}
+
+  /* deadline strip */
+  .strip{display:flex;margin-top:18px;border-top:1px solid var(--ink);padding-top:0}
+  .strip .cell{flex:1;padding:12px 16px 4px;border-left:1px solid var(--line)}
+  .strip .cell:first-child{border-left:0;padding-left:0}
+  .strip .d{font-size:13px;color:var(--muted)}
+  .strip .n{font-size:clamp(26px,4vw,40px);font-weight:800;letter-spacing:-.03em;line-height:1.1}
+  .strip .l{font-size:13px;color:var(--muted);max-width:20ch}
+  @media (max-width:720px){ .strip{flex-wrap:wrap} .strip .cell{flex:1 1 40%;padding-left:0;border-left:0} }
+
+  /* controls */
+  .controls{display:flex;gap:10px;margin-top:26px;flex-wrap:wrap}
+  .search{flex:1;min-width:240px;display:flex;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:0 14px;height:48px}
+  .search svg{width:18px;height:18px;color:var(--muted);flex:none}
+  .search input{border:0;outline:none;background:none;font:inherit;width:100%;padding-left:10px}
+  select{height:48px;border:1px solid var(--line);border-radius:10px;background:var(--card);font:inherit;padding:0 12px;color:var(--ink)}
+  .btn-more{height:48px;border:1px solid var(--line);border-radius:10px;background:var(--card);padding:0 18px;font-weight:600}
+  .morefilters{display:none;gap:10px;margin-top:10px;flex-wrap:wrap}
+  .morefilters.on{display:flex}
+  .morefilters label{font-size:14px;color:var(--muted);display:flex;align-items:center;gap:8px}
+
+  /* who chips */
+  .who{margin-top:26px}
+  .who h2{font-size:15px;font-weight:700}
+  .chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+  .chip{border:1px solid var(--line);background:var(--card);border-radius:999px;padding:8px 14px;font-size:14px;display:flex;align-items:center;gap:8px}
+  .chip i{width:8px;height:8px;border-radius:50%;background:#d8d5d1;display:inline-block}
+  .chip.on{background:var(--ink);color:#fff;border-color:var(--ink)}
+  .chip.on i{background:var(--accent)}
+
+  .count{margin-top:22px;font-size:14px;color:var(--muted)}
+  .count b{color:var(--ink)}
+
+  /* list */
+  .list{margin-top:12px}
+  .row{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px 20px;margin-bottom:10px;cursor:pointer}
+  .row:hover{border-color:#c9c6c1}
+  .row .top{display:flex;justify-content:space-between;gap:16px;align-items:baseline}
+  .row .name{font-size:18px;font-weight:700;letter-spacing:-.015em}
+  .row .sec{color:var(--muted);font-size:14px;font-weight:600;margin-left:8px;white-space:nowrap}
+  .row .save{font-size:18px;font-weight:800;white-space:nowrap;letter-spacing:-.02em}
+  .row .save small{display:block;font-size:12px;color:var(--muted);font-weight:400;text-align:right}
+  .row .tags{display:flex;gap:6px;flex-wrap:wrap;margin-top:8px}
+  .row .tags span{font-size:12px;background:var(--bg);border-radius:999px;padding:3px 9px;color:#4a4a4a}
+  .row .tags span.regime{background:var(--accent-soft);color:#0a5c2e;font-weight:600}
+  .row .detail{display:none;margin-top:14px;border-top:1px solid var(--line);padding-top:14px;font-size:15px;color:#3d3d3d}
+  .row.open .detail{display:block}
+  .row .detail .facts{display:flex;flex-wrap:wrap;gap:8px 24px;margin-top:10px;font-size:14px}
+  .row .detail .facts b{color:var(--ink)}
+  .row .detail .facts span{color:var(--muted)}
+  .empty{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:40px 20px;text-align:center;color:var(--muted);font-size:17px}
+
+  .note{margin-top:28px;font-size:14px;color:var(--muted);max-width:70ch}
+  footer{margin-top:40px;padding:28px 0 40px;border-top:1px solid var(--line);color:var(--muted);font-size:14px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+  footer a{color:var(--ink);text-decoration:underline;text-underline-offset:3px}
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="6" fill="#0a7d3e"/><rect x="7" y="13" width="3" height="5" fill="#fff"/><rect x="11" y="10" width="3" height="8" fill="#fff"/><rect x="15" y="7" width="3" height="11" fill="#fff"/></svg>
+      <span>TaxBreak</span>
+    </a>
+    <nav>
+      <a href="#list" class="active">All breaks</a>
+      <a href="#" id="navAz">A to Z</a>
+      <a href="#" id="navMar">31 March</a>
+      <a href="#about">For your CA</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+  <h1>Every tax break in the Income Tax Act.</h1>
+  <p class="lede">All <b id="totalCount">64</b> ways to pay less income tax in <b>FY 2025-26</b>, each with what it can save, its deadline and the section it comes from. Pick who you are for your own. <b id="marCount">22</b> close on 31 March.</p>
+
+  <section class="chartcard" aria-label="What each break can save">
+    <div class="cap">What each can save in a year, at the top rate (30% + cess)
+      <span class="capright" id="chartCap">64 of 64 with a figure match your filters. Pick one to see it.</span>
+    </div>
+    <div class="chart" id="chart">
+      <div class="axis"></div>
+      <div class="chartTip" id="chartTip"></div>
+    </div>
+  </section>
+
+  <section class="strip" id="strip"></section>
+
+  <div class="controls">
+    <label class="search">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
+      <input id="q" type="search" placeholder="Search: 80C, HRA, NPS, home loan, senior citizen" autocomplete="off">
+    </label>
+    <select id="regime" aria-label="Regime">
+      <option value="all">Old + new regime</option>
+      <option value="old">Old regime</option>
+      <option value="new">New regime</option>
+      <option value="both">Works in both</option>
+    </select>
+    <select id="sort" aria-label="Sort">
+      <option value="worth">Worth most first</option>
+      <option value="az">A to Z</option>
+    </select>
+    <button class="btn-more" id="moreBtn" type="button">More filters</button>
+  </div>
+  <div class="morefilters" id="moreFilters">
+    <label>Kind
+      <select id="kind">
+        <option value="all">All kinds</option>
+        <option value="Deduction">Deduction</option>
+        <option value="Exemption">Exemption</option>
+        <option value="Rebate">Rebate</option>
+        <option value="Capital gains">Capital gains</option>
+        <option value="Business">Business</option>
+      </select>
+    </label>
+    <label>Deadline
+      <select id="deadline">
+        <option value="all">Any deadline</option>
+        <option value="31 Mar">31 March</option>
+        <option value="31 Jul">31 July (ITR)</option>
+        <option value="Anytime">No deadline</option>
+      </select>
+    </label>
+  </div>
+
+  <section class="who">
+    <h2>Who you are</h2>
+    <div class="chips" id="chips"></div>
+  </section>
+
+  <div class="count" id="countLine"></div>
+  <section class="list" id="list"></section>
+
+  <p class="note" id="about"><b>How to read the savings.</b> “Up to ₹X” is the most a break can save in a year at the top slab — 30% plus 4% health &amp; education cess (31.2%). Where a break has no fixed cap, the figure is for the example amount shown. Rebates save their face value; the equity LTCG exemption saves 12.5% of ₹1,25,000. Most deductions work only in the old regime; the new regime keeps the standard deduction, employer NPS, 80JJAA, 80CCH and the 87A rebate. Sections are from the Income-tax Act, 1961 (FY 2025-26); from 1 April 2026 they move to the Income-tax Act, 2025 with new numbers. This is general information, not tax advice — confirm with your CA before filing.</p>
+</main>
+
+<footer class="wrap">
+  <span>© 2026 TaxBreak · FY 2025-26 (AY 2026-27) · Figures checked against the Income-tax Act</span>
+  <span>Made by <a href="https://github.com/sauravhhh" target="_blank" rel="noopener">sauravhhh</a> · Inspired by <a href="https://everytaxbreak.com/" target="_blank" rel="noopener">everytaxbreak.com</a></span>
+</footer>
+
+<script>
+/* ---------- data: 64 Indian tax breaks, FY 2025-26 (AY 2026-27) ---------- */
+/* save = max saving at the top slab (30% + 4% cess = 31.2%), unless noted.
+   ex:true means the saving is for the example amount shown in the description. */
+const DATA = [
+{n:"Invest under 80C",s:"80C",k:"Deduction",w:["salaried","self-employed","business","investor","parent","homeowner"],max:150000,save:46800,r:"old",dl:"31 Mar",d:"PPF, ELSS, LIC premium, EPF, NSC, 5-year tax-saver FD, Sukanya Samriddhi, tuition fees for two children, home-loan principal. The ₹1.5L basket is shared with 80CCC and 80CCD(1)."},
+{n:"Pension plans under 80CCC",s:"80CCC",k:"Deduction",w:["salaried","self-employed"],max:150000,save:46800,r:"old",dl:"31 Mar",d:"Annuity or pension plans of a life insurer. Shares the same ₹1.5L basket as 80C — no extra room once 80C is full."},
+{n:"Your own NPS contribution",s:"80CCD(1)",k:"Deduction",w:["salaried","self-employed"],max:150000,save:46800,r:"old",dl:"31 Mar",d:"Own NPS Tier-1 contribution — 10% of salary (20% of income for others). Within the ₹1.5L basket with 80C."},
+{n:"Extra NPS ₹50,000",s:"80CCD(1B)",k:"Deduction",w:["salaried","self-employed"],max:50000,save:15600,r:"old",dl:"31 Mar",d:"Additional NPS contribution, over and above the ₹1.5L 80C limit. The most under-used deduction."},
+{n:"Employer NPS contribution",s:"80CCD(2)",k:"Deduction",w:["salaried"],max:null,save:43680,r:"both",dl:"31 Mar",d:"Employer's NPS contribution — 14% of basic under the new regime (10% private / 14% govt under old). Available in both regimes. Example: basic ₹10L.",ex:true},
+{n:"Agniveer contribution",s:"80CCH",k:"Deduction",w:["armed-forces"],max:null,save:31200,r:"both",dl:"31 Mar",d:"An Agniveer's own contribution to the Agnipath corpus, and the government's matching share. Available in both regimes. Example: ₹1L contribution.",ex:true},
+{n:"Health insurance — self & family",s:"80D",k:"Deduction",w:["salaried","self-employed","parent"],max:50000,save:15600,r:"old",dl:"31 Mar",d:"Health premium for self, spouse, children — ₹25,000 (₹50,000 if you or your spouse is a senior citizen). Preventive check-up ₹5,000 sits inside the limit."},
+{n:"Health insurance — parents",s:"80D",k:"Deduction",w:["salaried","self-employed","parent"],max:50000,save:15600,r:"old",dl:"31 Mar",d:"Health premium for parents — ₹25,000 (₹50,000 if a parent is a senior citizen). Claim it on top of your own 80D."},
+{n:"Disabled dependant",s:"80DD",k:"Deduction",w:["salaried","self-employed","parent","disabled"],max:125000,save:39000,r:"old",dl:"31 Mar",d:"Maintenance and medical treatment of a dependant with disability — ₹75,000 (₹1,25,000 for severe disability, 80%+). Flat amount, no bills needed; a government-doctor certificate is."},
+{n:"Treatment of specified diseases",s:"80DDB",k:"Deduction",w:["salaried","self-employed","senior"],max:100000,save:31200,r:"old",dl:"31 Mar",d:"Medical treatment of specified diseases (cancer, kidney failure, Parkinson's and more) — ₹40,000 (₹1,00,000 for senior citizens)."},
+{n:"Education loan interest",s:"80E",k:"Deduction",w:["salaried","self-employed","student","parent"],max:null,save:31200,r:"old",dl:"31 Mar",d:"Interest on an education loan for self, spouse, children or a student you are guardian of. No cap, for 8 years. Example: ₹1L interest.",ex:true},
+{n:"First home loan interest",s:"80EE",k:"Deduction",w:["homeowner"],max:50000,save:15600,r:"old",dl:"31 Mar",d:"Extra interest on a first home loan (sanctioned in 2016-17, house value ≤₹50L). For existing borrowers; on top of 24(b)."},
+{n:"Affordable home loan interest",s:"80EEA",k:"Deduction",w:["homeowner"],max:150000,save:46800,r:"old",dl:"31 Mar",d:"Extra interest on an affordable-housing loan (stamp duty ≤₹45L, sanctioned till 31 Mar 2022). For existing borrowers; on top of 24(b)."},
+{n:"Home loan interest",s:"24(b)",k:"Deduction",w:["homeowner","landlord"],max:200000,save:62400,r:"old",dl:"31 Mar",d:"Interest on a home loan for a self-occupied house — up to ₹2,00,000 a year. For a let-out house the full interest is deductible (loss set-off capped at ₹2L)."},
+{n:"Donations",s:"80G",k:"Deduction",w:["donor","salaried","self-employed","business"],max:null,save:31200,r:"old",dl:"31 Mar",d:"Donations to approved funds and charities — 50% or 100% deductible, some capped at 10% of income. Cash donations above ₹2,000 are not allowed. Example: ₹1L donated.",ex:true},
+{n:"Rent when you get no HRA",s:"80GG",k:"Deduction",w:["salaried","self-employed"],max:60000,save:18720,r:"old",dl:"31 Mar",d:"Rent paid when you get no HRA — least of ₹5,000 a month, 25% of total income, and rent paid minus 10% of total income."},
+{n:"Donations for research",s:"80GGA",k:"Deduction",w:["donor","salaried","self-employed"],max:null,save:31200,r:"old",dl:"31 Mar",d:"Donations for scientific research or rural development — 100% deductible. Not for those with business income. Example: ₹1L donated.",ex:true},
+{n:"Donations to political parties",s:"80GGC",k:"Deduction",w:["donor"],max:null,save:31200,r:"old",dl:"31 Mar",d:"Donations to political parties — 100% of the donation. Example: ₹1L donated.",ex:true},
+{n:"Savings account interest",s:"80TTA",k:"Deduction",w:["salaried","self-employed","investor"],max:10000,save:3120,r:"old",dl:"31 Jul",d:"Interest on savings accounts — ₹10,000. (Senior citizens use 80TTB instead.)"},
+{n:"Senior citizen deposit interest",s:"80TTB",k:"Deduction",w:["senior","investor"],max:50000,save:15600,r:"old",dl:"31 Jul",d:"Interest on deposits for senior citizens — ₹50,000 (savings, FD and post-office interest together)."},
+{n:"Your own disability",s:"80U",k:"Deduction",w:["disabled"],max:125000,save:39000,r:"old",dl:"31 Mar",d:"Taxpayer's own disability — ₹75,000 (₹1,25,000 for severe disability, 80%+). Flat amount; claim 80U for yourself and 80DD for a dependant, not both for the same person."},
+{n:"Royalty on patents",s:"80RRB",k:"Deduction",w:["self-employed","business"],max:300000,save:93600,r:"old",dl:"31 Jul",d:"Royalty on patents — up to ₹3,00,000."},
+{n:"Royalty on books",s:"80QQB",k:"Deduction",w:["self-employed"],max:300000,save:93600,r:"old",dl:"31 Jul",d:"Royalty on books (literary, artistic or scientific) — up to ₹3,00,000."},
+{n:"Hire new employees",s:"80JJAA",k:"Deduction",w:["business"],max:null,save:28080,r:"both",dl:"31 Jul",d:"30% of additional wages for new employees, for 3 years. Available in both regimes. Example: one employee at ₹25,000/month.",ex:true},
+{n:"Startup profits",s:"80IAC",k:"Deduction",w:["startup","business"],max:null,save:312000,r:"old",dl:"31 Jul",d:"100% deduction on profits for 3 consecutive years (out of 10) for DPIIT-recognised startups. Example: ₹10L profit.",ex:true},
+{n:"Affordable housing projects",s:"80IBA",k:"Deduction",w:["business"],max:null,save:312000,r:"old",dl:"31 Jul",d:"100% deduction on profits from affordable housing projects (for existing approved projects). Example: ₹10L profit.",ex:true},
+{n:"Co-operative societies",s:"80P",k:"Deduction",w:["business","farmer"],max:100000,save:31200,r:"old",dl:"31 Jul",d:"Co-operative societies — up to ₹1,00,000 for consumer co-ops (and more for others, e.g. cottage industries)."},
+{n:"Producer companies",s:"80PA",k:"Deduction",w:["business","farmer"],max:null,save:312000,r:"old",dl:"31 Jul",d:"100% deduction for producer companies (turnover up to ₹100 crore) for 5 years. Example: ₹10L profit.",ex:true},
+{n:"Inter-corporate dividend",s:"80M",k:"Deduction",w:["business"],max:null,save:31200,r:"old",dl:"31 Jul",d:"Dividend received from a domestic company, deductible to the extent it is distributed onward to shareholders. Example: ₹1L dividend.",ex:true},
+{n:"Infrastructure",s:"80IA",k:"Deduction",w:["business"],max:null,save:312000,r:"old",dl:"31 Jul",d:"100% deduction for 10 years for infrastructure (roads, ports, power, water). For existing undertakings. Example: ₹10L profit.",ex:true},
+{n:"Units in special-category states",s:"80IC",k:"Deduction",w:["business"],max:null,save:312000,r:"old",dl:"31 Jul",d:"100% deduction for units in Himachal, Uttarakhand, the North East and J&K. For existing undertakings. Example: ₹10L profit.",ex:true},
+{n:"Units in the North East",s:"80IE",k:"Deduction",w:["business"],max:null,save:312000,r:"old",dl:"31 Jul",d:"100% deduction for 10 years for units in the North Eastern states. For existing undertakings. Example: ₹10L profit.",ex:true},
+{n:"House Rent Allowance (HRA)",s:"10(13A)",k:"Exemption",w:["salaried"],max:420000,save:131040,r:"old",dl:"31 Mar",d:"HRA is exempt up to the lowest of: actual HRA, rent paid minus 10% of salary, and 50% of salary (metro) / 40% (non-metro). Example: basic ₹12L, rent ₹45,000/month.",ex:true},
+{n:"Leave Travel Allowance (LTA)",s:"10(5)",k:"Exemption",w:["salaried"],max:null,save:31200,r:"old",dl:"31 Mar",d:"Leave Travel Allowance for domestic travel for self and family — twice in a block of 4 years. Example: ₹1L of travel.",ex:true},
+{n:"Standard deduction (new regime)",s:"16(ia)",k:"Deduction",w:["salaried"],max:75000,save:23400,r:"new",dl:"Anytime",d:"₹75,000 flat for salaried employees and pensioners under the new regime. Automatic — no action needed."},
+{n:"Standard deduction (old regime)",s:"16(ia)",k:"Deduction",w:["salaried"],max:50000,save:15600,r:"old",dl:"Anytime",d:"₹50,000 flat for salaried employees and pensioners under the old regime. Automatic — no action needed."},
+{n:"Rebate — no tax up to ₹12L",s:"87A",k:"Rebate",w:["salaried","self-employed","investor"],max:60000,save:60000,r:"new",dl:"31 Jul",d:"New regime: rebate up to ₹60,000 — no tax on taxable income up to ₹12L (₹12.75L for salaried, with the ₹75,000 standard deduction). Marginal relief applies just above ₹12L."},
+{n:"Rebate — no tax up to ₹5L",s:"87A",k:"Rebate",w:["salaried","self-employed","investor"],max:12500,save:12500,r:"old",dl:"31 Jul",d:"Old regime: rebate up to ₹12,500 — no tax on total income up to ₹5L."},
+{n:"Gratuity",s:"10(10)",k:"Exemption",w:["salaried"],max:2000000,save:624000,r:"both",dl:"Anytime",d:"Gratuity on retirement or resignation — up to ₹20,00,000 tax-free."},
+{n:"Leave encashment",s:"10(10AA)",k:"Exemption",w:["salaried"],max:2500000,save:780000,r:"both",dl:"Anytime",d:"Leave encashment on retirement — up to ₹25,00,000 tax-free (non-government employees)."},
+{n:"Voluntary retirement (VRS)",s:"10(10C)",k:"Exemption",w:["salaried"],max:500000,save:156000,r:"both",dl:"Anytime",d:"Compensation on voluntary retirement — up to ₹5,00,000 tax-free."},
+{n:"Commuted pension",s:"10(10A)",k:"Exemption",w:["salaried","senior"],max:null,save:312000,r:"both",dl:"Anytime",d:"Commuted pension — 1/3 tax-free (1/2 if you get no gratuity). Example: ₹10L commuted value.",ex:true},
+{n:"EPF & PPF are tax-free",s:"10(11) · 10(12)",k:"Exemption",w:["salaried","investor"],max:null,save:31200,r:"both",dl:"Anytime",d:"EPF and PPF are EEE — contribution, interest and maturity all tax-free. PPF interest (~7.1%) is never taxed. Example: ₹1L of interest.",ex:true},
+{n:"Life insurance maturity",s:"10(10D)",k:"Exemption",w:["salaried","investor"],max:null,save:31200,r:"both",dl:"Anytime",d:"Life insurance maturity and death benefit are fully tax-free (if the premium is ≤10% of the sum assured). Example: ₹1L received.",ex:true},
+{n:"Tax-free bond interest",s:"10(15)",k:"Exemption",w:["investor"],max:null,save:31200,r:"both",dl:"Anytime",d:"Interest on tax-free bonds (NHAI, REC, IRFC and others) is fully exempt. Example: ₹1L interest.",ex:true},
+{n:"Scholarships",s:"10(16)",k:"Exemption",w:["student"],max:null,save:31200,r:"both",dl:"Anytime",d:"Scholarships for education are fully tax-free. Example: ₹1L scholarship.",ex:true},
+{n:"Armed forces family pension",s:"10(19)",k:"Exemption",w:["armed-forces"],max:null,save:31200,r:"both",dl:"Anytime",d:"Family pension of armed forces personnel who died in service is tax-free. Example: ₹1L pension.",ex:true},
+{n:"NRI account interest",s:"10(4)",k:"Exemption",w:["nri"],max:null,save:31200,r:"both",dl:"Anytime",d:"Interest on NRE and FCNR accounts is tax-free for NRIs. Example: ₹1L interest.",ex:true},
+{n:"Income in the North East (tribal areas)",s:"10(26)",k:"Exemption",w:["salaried","self-employed","farmer"],max:null,save:312000,r:"both",dl:"Anytime",d:"Income of members of Scheduled Tribes in specified North Eastern areas is exempt from income tax. Example: ₹10L income.",ex:true},
+{n:"Sikkimese income",s:"10(26AAA)",k:"Exemption",w:["salaried","self-employed"],max:null,save:312000,r:"both",dl:"Anytime",d:"Income of Sikkimese individuals is exempt from income tax. Example: ₹10L income.",ex:true},
+{n:"Compulsory acquisition of farm land",s:"10(37)",k:"Exemption",w:["farmer"],max:null,save:312000,r:"both",dl:"Anytime",d:"Capital gains on compulsory acquisition of agricultural land are exempt. Example: ₹10L gain.",ex:true},
+{n:"Family pension deduction",s:"57(iia)",k:"Deduction",w:["senior"],max:25000,save:7800,r:"new",dl:"31 Jul",d:"Family pension — 1/3 or ₹25,000 (new regime) / ₹15,000 (old), whichever is lower."},
+{n:"Equity LTCG up to ₹1.25L tax-free",s:"112A",k:"Capital gains",w:["investor"],max:125000,save:15625,r:"both",dl:"31 Mar",d:"Long-term gains on listed shares and equity funds up to ₹1,25,000 a year are tax-free; above that, 12.5%."},
+{n:"Equity STCG at 20%, not your slab",s:"111A",k:"Capital gains",w:["investor"],max:null,save:10000,r:"both",dl:"31 Mar",d:"Short-term gains on listed equity are taxed at 20%, not your slab rate (up to 30%). Example: ₹1L gain saves ₹10,000.",ex:true},
+{n:"Reinvest house gains in a house",s:"54",k:"Capital gains",w:["homeowner","investor","landlord"],max:null,save:125000,r:"both",dl:"31 Jul",d:"Reinvest long-term gains from selling a house into another house and the gain is exempt. Example: ₹10L gain.",ex:true},
+{n:"Reinvest any sale proceeds in a house",s:"54F",k:"Capital gains",w:["investor","homeowner"],max:null,save:125000,r:"both",dl:"31 Jul",d:"Reinvest the entire sale proceeds of any long-term asset (not a house) into a house and the gain is exempt. Example: ₹10L gain.",ex:true},
+{n:"Invest gains in 54EC bonds",s:"54EC",k:"Capital gains",w:["investor","landlord"],max:5000000,save:625000,r:"both",dl:"31 Jul",d:"Invest long-term gains in NHAI or REC bonds (up to ₹50L, locked in 5 years) and the gain is exempt."},
+{n:"Reinvest farm land gains in farm land",s:"54B",k:"Capital gains",w:["farmer"],max:null,save:125000,r:"both",dl:"31 Jul",d:"Reinvest gains from agricultural land into new agricultural land and the gain is exempt. Example: ₹10L gain.",ex:true},
+{n:"Presumptive tax for small business",s:"44AD",k:"Business",w:["business"],max:null,save:436800,r:"both",dl:"31 Jul",d:"Small business (turnover up to ₹3 crore if 95% digital, else ₹2 crore): only 6%/8% of turnover is treated as income. No books needed. Example: ₹1 crore turnover, 6% = ₹6L income vs ₹20L actual profit.",ex:true},
+{n:"Presumptive tax for professionals",s:"44ADA",k:"Business",w:["self-employed"],max:null,save:156000,r:"both",dl:"31 Jul",d:"Professionals (receipts up to ₹75L if 95% digital, else ₹50L): only 50% of receipts is treated as income. No books needed. Example: ₹20L receipts, 50% = ₹10L income.",ex:true},
+{n:"Presumptive tax for truck owners",s:"44AE",k:"Business",w:["business"],max:null,save:31200,r:"both",dl:"31 Jul",d:"Goods carriage owners: ₹7,500 a month per vehicle (or ₹1,000 per tonne) is treated as income. Example: ₹1L saved.",ex:true},
+{n:"Specified business — 100% of capital spend",s:"35AD",k:"Business",w:["business"],max:null,save:312000,r:"old",dl:"31 Jul",d:"100% deduction on capital expenditure for specified businesses (cold chain, warehousing, affordable housing, hospitals and more). Example: ₹10L spend.",ex:true},
+{n:"Contributions to scientific research",s:"35(1)(ii)",k:"Business",w:["business"],max:null,save:312000,r:"old",dl:"31 Jul",d:"100% deduction for contributions to approved scientific research associations and institutions. Example: ₹10L contributed.",ex:true},
+{n:"Depreciation on business assets",s:"32",k:"Business",w:["business"],max:null,save:312000,r:"both",dl:"31 Jul",d:"Depreciation on plant, machinery, vehicles and computers (up to 40% on written-down value) lowers taxable profit every year. Example: ₹10L of depreciation.",ex:true},
+];
+const WHO = {salaried:"Salaried","self-employed":"Self-employed",business:"Business owner",investor:"Investor",homeowner:"Homeowner",landlord:"Landlord",senior:"Senior citizen (60+)","parent":"Parent",student:"Student",disabled:"Disabled / caregiver",nri:"NRI",startup:"Startup / founder",farmer:"Farmer","armed-forces":"Armed forces",donor:"Donor"};
+const REGIME_LABEL = {old:"Old regime",new:"New regime",both:"Both regimes"};
+
+/* ---------- helpers ---------- */
+const $ = id => document.getElementById(id);
+const inr = n => "₹" + n.toLocaleString("en-IN");
+const state = {q:"", regime:"all", kind:"all", deadline:"all", sort:"worth", who:new Set()};
+let selectedDot = null;
+
+function filtered(){
+  const q = state.q.trim().toLowerCase();
+  return DATA.filter(b => {
+    if (q && !(b.n + " " + b.s + " " + b.d + " " + b.k).toLowerCase().includes(q)) return false;
+    if (state.regime === "old" && b.r === "new") return false;
+    if (state.regime === "new" && b.r === "old") return false;
+    if (state.regime === "both" && b.r !== "both") return false;
+    if (state.kind !== "all" && b.k !== state.kind) return false;
+    if (state.deadline !== "all" && b.dl !== state.deadline) return false;
+    if (state.who.size && ![...state.who].some(t => b.w.includes(t))) return false;
+    return true;
+  }).sort((a, b) => state.sort === "az" ? a.n.localeCompare(b.n) : b.save - a.save);
+}
+
+/* ---------- chart ---------- */
+function renderChart(list){
+  const chart = $("chart");
+  chart.querySelectorAll(".dot,.tick").forEach(e => e.remove());
+  const logMin = 3, logMax = 6; /* ₹1k .. ₹10L */
+  const groups = {};
+  list.forEach(b => {
+    const x = Math.max(0, Math.min(100, (Math.log10(Math.max(b.save, 1000)) - logMin) / (logMax - logMin) * 100));
+    const key = x.toFixed(1);
+    groups[key] = groups[key] || [];
+    groups[key].push(b);
+  });
+  Object.keys(groups).forEach(key => {
+    groups[key].forEach((b, i) => {
+      const dot = document.createElement("div");
+      dot.className = "dot" + (selectedDot === b ? " sel" : "");
+      dot.style.left = key + "%";
+      dot.style.bottom = (36 + i * 9) + "px";
+      dot.title = b.n + " — up to " + inr(b.save);
+      dot.addEventListener("mouseenter", () => showTip(b, dot));
+      dot.addEventListener("mouseleave", hideTip);
+      dot.addEventListener("click", () => {
+        selectedDot = b; renderChart(list);
+        showTip(b, dot);
+        const row = document.querySelector(`[data-name="${CSS.escape(b.n)}"]`);
+        if (row) row.scrollIntoView({behavior:"smooth", block:"center"});
+      });
+      chart.appendChild(dot);
+    });
+  });
+  [["₹1k",0],["₹10k",33.33],["₹1L",66.66],["₹10L",100]].forEach(([label, x]) => {
+    const t = document.createElement("div");
+    t.className = "tick"; t.style.left = x + "%";
+    t.innerHTML = "<i></i>" + label;
+    chart.appendChild(t);
+  });
+  $("chartCap").textContent = list.length + " of " + DATA.length + " with a figure match your filters. Pick one to see it.";
+}
+function showTip(b, dot){
+  const tip = $("chartTip");
+  tip.style.display = "block";
+  tip.style.left = dot.style.left;
+  tip.style.bottom = (parseInt(dot.style.bottom) + 16) + "px";
+  tip.innerHTML = "<b>" + b.n + "</b> — up to " + inr(b.save);
+}
+function hideTip(){ $("chartTip").style.display = "none"; }
+
+/* ---------- strip ---------- */
+function renderStrip(){
+  const mar = DATA.filter(b => b.dl === "31 Mar").length;
+  const jul = DATA.filter(b => b.dl === "31 Jul").length;
+  $("strip").innerHTML = [
+    ["Today", DATA.length, "open breaks"],
+    ["31 Mar", mar, "close — invest by FY-end"],
+    ["31 Jul", jul, "close — claim in your ITR"],
+    ["31 Dec", DATA.length, "claimable in a belated return"],
+  ].map(([d, n, l]) => `<div class="cell"><div class="d">${d}</div><div class="n">${n}</div><div class="l">${l}</div></div>`).join("");
+  $("totalCount").textContent = DATA.length;
+  $("marCount").textContent = mar;
+}
+
+/* ---------- list ---------- */
+function renderList(){
+  const list = filtered();
+  const el = $("list");
+  $("countLine").innerHTML = list.length === DATA.length
+    ? `Showing <b>all ${DATA.length} breaks</b> · sorted by ${state.sort === "az" ? "name" : "saving"}`
+    : `Showing <b>${list.length} of ${DATA.length} breaks</b> · sorted by ${state.sort === "az" ? "name" : "saving"}`;
+  if (!list.length){
+    el.innerHTML = `<div class="empty">No tax break matches those filters.<br>Try clearing a filter or searching a section number like 80C.</div>`;
+    renderChart(list);
+    return;
+  }
+  el.innerHTML = list.map(b => {
+    const whoTags = b.w.map(t => WHO[t]).join(" · ");
+    return `<article class="row" data-name="${b.n.replace(/"/g, "&quot;")}">
+      <div class="top"><div><span class="name">${b.n}</span><span class="sec">§ ${b.s}</span></div>
+      <div class="save">up to ${inr(b.save)}<small>a year${b.ex ? " · example" : ""}</small></div></div>
+      <div class="tags"><span class="regime">${REGIME_LABEL[b.r]}</span><span>${b.k}</span><span>Deadline: ${b.dl}</span></div>
+      <div class="detail"><p>${b.d}</p>
+        <div class="facts">
+          <span>Max amount: <b>${b.max ? inr(b.max) : "No fixed cap"}</b></span>
+          <span>Regime: <b>${REGIME_LABEL[b.r]}</b></span>
+          <span>Deadline: <b>${b.dl}</b></span>
+          <span>For: <b>${whoTags}</b></span>
+        </div>
+      </div>
+    </article>`;
+  }).join("");
+  el.querySelectorAll(".row").forEach(row => row.addEventListener("click", () => row.classList.toggle("open")));
+  renderChart(list);
+}
+
+/* ---------- chips ---------- */
+function renderChips(){
+  $("chips").innerHTML = Object.keys(WHO).map(k =>
+    `<button class="chip${state.who.has(k) ? " on" : ""}" data-who="${k}" type="button"><i></i>${WHO[k]}</button>`).join("");
+  $("chips").querySelectorAll(".chip").forEach(c => c.addEventListener("click", () => {
+    const k = c.dataset.who;
+    state.who.has(k) ? state.who.delete(k) : state.who.add(k);
+    renderChips(); renderList();
+  }));
+}
+
+/* ---------- events ---------- */
+$("q").addEventListener("input", e => { state.q = e.target.value; renderList(); });
+$("regime").addEventListener("change", e => { state.regime = e.target.value; renderList(); });
+$("sort").addEventListener("change", e => { state.sort = e.target.value; renderList(); });
+$("kind").addEventListener("change", e => { state.kind = e.target.value; renderList(); });
+$("deadline").addEventListener("change", e => { state.deadline = e.target.value; renderList(); });
+$("moreBtn").addEventListener("click", () => $("moreFilters").classList.toggle("on"));
+$("navAz").addEventListener("click", e => {
+  e.preventDefault();
+  state.sort = "az"; $("sort").value = "az"; renderList();
+  $("list").scrollIntoView({behavior:"smooth"});
+});
+$("navMar").addEventListener("click", e => {
+  e.preventDefault();
+  state.deadline = "31 Mar"; $("deadline").value = "31 Mar";
+  $("moreFilters").classList.add("on");
+  renderList();
+  $("list").scrollIntoView({behavior:"smooth"});
+});
+
+/* ---------- init ---------- */
+renderStrip();
+renderChips();
+renderList();
+</script>
+</body>
+</html>
