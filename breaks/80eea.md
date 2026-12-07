@@ -22,8 +22,8 @@ Do not count two breaks that share a limit twice — 80C, 80CCC and 80CCD(1) sha
 
 ## Have your agent do it
 
-Read https://sauravhhh.github.io/TaxBreak/breaks/80eea.md. I'll attach last year's ITR; if it isn't attached, ask me for it, or for the figures you need, before you start. Tell me whether the Affordable home loan interest (§ 80EEA) applies to me, what it is worth on my numbers, and what I need to do and by when. Say what you would need to know to be sure.
+Read https://taxbreak.vercel.app/breaks/80eea.md. I'll attach last year's ITR; if it isn't attached, ask me for it, or for the figures you need, before you start. Tell me whether the Affordable home loan interest (§ 80EEA) applies to me, what it is worth on my numbers, and what I need to do and by when. Say what you would need to know to be sure.
 
 ---
 
-Part of [TaxBreak](https://sauravhhh.github.io/TaxBreak/) — every Indian income tax break for FY 2025-26. Information, not tax advice.
+Part of [TaxBreak](https://taxbreak.vercel.app/) — every Indian income tax break for FY 2025-26. Information, not tax advice.
